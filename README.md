@@ -1,3 +1,3 @@
-# Mon Budget Facile
+# Le Budget Facile
 
 Calculateurs gratuits : https://mon-budget-facile.github.io
